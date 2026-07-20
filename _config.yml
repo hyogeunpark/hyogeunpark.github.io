@@ -1,0 +1,10 @@
+title: TTT.Studio
+description: 앱 정책 및 문서
+theme: minima
+lang: ko
+
+# 앱 정책 페이지는 사이트 헤더 메뉴에 노출하지 않음 (index에서 링크)
+header_pages: []
+
+exclude:
+  - README.md
